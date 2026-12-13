@@ -1,0 +1,9 @@
+item_id,item_name,meal_slot,price,unit_cost,shortage_penalty,shelf_life_hours
+IT01,Idli Plate,breakfast,30,14,15,4
+IT02,Masala Dosa,breakfast,50,24,25,1
+IT03,Veg Meals,lunch,70,40,35,4
+IT04,Veg Biryani,lunch,80,45,40,4
+IT05,Curd Rice,lunch,40,18,20,4
+IT06,Samosa,snacks,15,7,8,6
+IT07,Veg Puff,snacks,20,11,10,8
+IT08,Tea,snacks,12,5,6,1

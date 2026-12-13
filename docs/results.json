@@ -1,0 +1,189 @@
+{
+  "version": "v20261213-194840",
+  "model": "Ridge regression",
+  "coverage": 75.73529411764706,
+  "rows": 1216,
+  "rejected": 0,
+  "days": 152,
+  "stockouts": 267,
+  "train_range": [
+    "2026-06-02",
+    "2026-10-19"
+  ],
+  "test_range": [
+    "2026-10-21",
+    "2026-11-30"
+  ],
+  "table": [
+    {
+      "Model": "Baseline: rolling same weekday",
+      "CV MAE (train)": NaN,
+      "MAE": 14.527113970588236,
+      "RMSE": 20.005018614363482,
+      "WAPE %": 15.592198721490016,
+      "Bias": 1.1861213235294117
+    },
+    {
+      "Model": "Ridge regression (selected)",
+      "CV MAE (train)": 10.133524556515596,
+      "MAE": 10.400205525402034,
+      "RMSE": 15.044277763542997,
+      "WAPE %": 11.162717634398838,
+      "Bias": -0.7515453342688723
+    },
+    {
+      "Model": "Random forest",
+      "CV MAE (train)": 11.508875874591492,
+      "MAE": 9.813362562180746,
+      "RMSE": 14.046369854302924,
+      "WAPE %": 10.532849092073091,
+      "Bias": -0.4918613629762235
+    },
+    {
+      "Model": "Gradient boosting",
+      "CV MAE (train)": 11.71911561113204,
+      "MAE": 9.913639995448966,
+      "RMSE": 13.911308264541235,
+      "WAPE %": 10.640478568235018,
+      "Bias": 2.078191258449788
+    }
+  ],
+  "by_item": [
+    {
+      "item_id": "IT01",
+      "MAE": 6.831912273088788,
+      "RMSE": 8.613910710765929,
+      "WAPE %": 9.006786246026321,
+      "Bias": 0.22221761526228517,
+      "baseline MAE": 11.779411764705882
+    },
+    {
+      "item_id": "IT02",
+      "MAE": 6.276115856477659,
+      "RMSE": 7.561000177649704,
+      "WAPE %": 11.763392454258016,
+      "Bias": 0.25501916049591894,
+      "baseline MAE": 7.823529411764706
+    },
+    {
+      "item_id": "IT03",
+      "MAE": 14.67202688079113,
+      "RMSE": 18.16332058162561,
+      "WAPE %": 11.883013671912778,
+      "Bias": 7.892419518000743,
+      "baseline MAE": 19.727941176470587
+    },
+    {
+      "item_id": "IT04",
+      "MAE": 7.921873881749427,
+      "RMSE": 10.08592522525935,
+      "WAPE %": 11.66495071370639,
+      "Bias": 1.6437863172787108,
+      "baseline MAE": 12.779411764705882
+    },
+    {
+      "item_id": "IT05",
+      "MAE": 4.553485354643063,
+      "RMSE": 5.764643799400484,
+      "WAPE %": 11.614291227146595,
+      "Bias": -0.7161525358105036,
+      "baseline MAE": 7.102941176470588
+    },
+    {
+      "item_id": "IT06",
+      "MAE": 11.156386988140625,
+      "RMSE": 15.27986280171881,
+      "WAPE %": 9.501932805530593,
+      "Bias": -2.5862575856936005,
+      "baseline MAE": 18.058823529411764
+    },
+    {
+      "item_id": "IT07",
+      "MAE": 7.9173471708150105,
+      "RMSE": 10.926819600964496,
+      "WAPE %": 11.286784226738378,
+      "Bias": -4.308814962901027,
+      "baseline MAE": 10.132352941176471
+    },
+    {
+      "item_id": "IT08",
+      "MAE": 23.87249579751057,
+      "RMSE": 29.352024663178536,
+      "WAPE %": 12.056816059348773,
+      "Bias": -8.414580200783504,
+      "baseline MAE": 28.8125
+    }
+  ],
+  "costs": [
+    {
+      "Policy": "Historical baseline",
+      "Units wasted": 2203,
+      "Units short": 1767,
+      "Waste cost \u20b9": 49665.0,
+      "Lost-sales cost \u20b9": 51800.0,
+      "Total cost \u20b9": 101465.0,
+      "Stock-out rate %": 43.75
+    },
+    {
+      "Policy": "ML recommendation",
+      "Units wasted": 2017,
+      "Units short": 1041,
+      "Waste cost \u20b9": 44609.0,
+      "Lost-sales cost \u20b9": 29254.0,
+      "Total cost \u20b9": 73863.0,
+      "Stock-out rate %": 31.985294117647058
+    },
+    {
+      "Policy": "Manager adjusted",
+      "Units wasted": 2017,
+      "Units short": 1041,
+      "Waste cost \u20b9": 44609.0,
+      "Lost-sales cost \u20b9": 29254.0,
+      "Total cost \u20b9": 73863.0,
+      "Stock-out rate %": 31.985294117647058
+    }
+  ],
+  "truth_costs": [
+    {
+      "Policy": "Historical baseline",
+      "Units wasted": 2192,
+      "Units short": 1771,
+      "Waste cost \u20b9": 49610.0,
+      "Lost-sales cost \u20b9": 48273.0,
+      "Total cost \u20b9": 97883.0,
+      "Stock-out rate %": 44.11764705882353
+    },
+    {
+      "Policy": "ML recommendation",
+      "Units wasted": 1999,
+      "Units short": 1038,
+      "Waste cost \u20b9": 45077.0,
+      "Lost-sales cost \u20b9": 26484.0,
+      "Total cost \u20b9": 71561.0,
+      "Stock-out rate %": 30.88235294117647
+    },
+    {
+      "Policy": "Manager adjusted",
+      "Units wasted": 1999,
+      "Units short": 1038,
+      "Waste cost \u20b9": 45077.0,
+      "Lost-sales cost \u20b9": 26484.0,
+      "Total cost \u20b9": 71561.0,
+      "Stock-out rate %": 30.88235294117647
+    }
+  ],
+  "truth_metrics": {
+    "model": {
+      "MAE": 10.48543033184605,
+      "RMSE": 15.60191705957143,
+      "WAPE %": 11.247533423757249,
+      "Bias": -0.8066923930924017
+    },
+    "baseline": {
+      "MAE": 14.501378676470589,
+      "RMSE": 21.558987085964734,
+      "WAPE %": 15.555369326024373,
+      "Bias": 1.1309742647058822
+    }
+  }
+}

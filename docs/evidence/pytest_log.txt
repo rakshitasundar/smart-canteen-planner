@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /home/claude/app_build
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 14 items
+
+tests/test_requirements.py::test_fr01_rows_that_do_not_reconcile_are_rejected PASSED [  7%]
+tests/test_requirements.py::test_fr01_documented_disposal_reconciles_but_undocumented_does_not PASSED [ 14%]
+tests/test_requirements.py::test_input_errors_are_reported PASSED        [ 21%]
+tests/test_requirements.py::test_fr02_baseline_model_and_chronological_split PASSED [ 28%]
+tests/test_requirements.py::test_no_future_leakage PASSED                [ 35%]
+tests/test_requirements.py::test_fr03_at01_sold_out_sales_are_not_exact_demand PASSED [ 42%]
+tests/test_requirements.py::test_fr04_three_policies_have_both_costs PASSED [ 50%]
+tests/test_requirements.py::test_fr05_uncertainty_and_override PASSED    [ 57%]
+tests/test_requirements.py::test_at02_cancelling_an_event_changes_the_advice PASSED [ 64%]
+tests/test_requirements.py::test_at03_higher_penalty_never_lowers_quantity PASSED [ 71%]
+tests/test_requirements.py::test_nfr01_shelf_life_caps_quantity PASSED   [ 78%]
+tests/test_requirements.py::test_nfr03_closure_days_are_excluded PASSED  [ 85%]
+tests/test_requirements.py::test_login_passwords_are_hashed PASSED       [ 92%]
+tests/test_requirements.py::test_mentor_holdout_can_be_scored PASSED     [100%]
+
+============================== 14 passed in 4.95s ==============================
